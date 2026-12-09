@@ -26,3 +26,4 @@ mono_crash.mem.*.blob
 *.pidb
 *.booproj
 *.svd
+.vs/
