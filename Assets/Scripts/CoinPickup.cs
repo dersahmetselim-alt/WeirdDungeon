@@ -12,11 +12,11 @@ public class CoinPickup : MonoBehaviour
         TryCollect(other);
     }
 
-    private void OnTriggerStay2D(Collider2D other)
+    /*private void OnTriggerStay2D(Collider2D other)
     {
         // SECURITY CHECK
         TryCollect(other);
-    }
+    }*/
 
     private void TryCollect (Collider2D other)
     {

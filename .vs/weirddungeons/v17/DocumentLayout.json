@@ -3,16 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\B3-7-2\\Documents\\Visual Studio 2022\\weirddungeons\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{974E110C-F02B-5B9D-CA5F-A9A5FDACF88A}|Assembly-CSharp.csproj|C:\\Users\\B3-7-2\\Documents\\Visual Studio 2022\\weirddungeons\\assets\\scripts\\lootbounce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{974E110C-F02B-5B9D-CA5F-A9A5FDACF88A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\lootbounce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{974E110C-F02B-5B9D-CA5F-A9A5FDACF88A}|Assembly-CSharp.csproj|c:\\users\\b3-7-2\\documents\\visual studio 2022\\weirddungeons\\assets\\scripts\\coinpickup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{974E110C-F02B-5B9D-CA5F-A9A5FDACF88A}|Assembly-CSharp.csproj|C:\\Users\\B3-7-2\\Documents\\Visual Studio 2022\\weirddungeons\\assets\\scripts\\coinpickup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{974E110C-F02B-5B9D-CA5F-A9A5FDACF88A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\coinpickup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{974E110C-F02B-5B9D-CA5F-A9A5FDACF88A}|Assembly-CSharp.csproj|c:\\users\\b3-7-2\\documents\\visual studio 2022\\weirddungeons\\assets\\scripts\\playerinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{974E110C-F02B-5B9D-CA5F-A9A5FDACF88A}|Assembly-CSharp.csproj|C:\\Users\\B3-7-2\\Documents\\Visual Studio 2022\\weirddungeons\\assets\\scripts\\playerinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{974E110C-F02B-5B9D-CA5F-A9A5FDACF88A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playerinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{974E110C-F02B-5B9D-CA5F-A9A5FDACF88A}|Assembly-CSharp.csproj|c:\\users\\b3-7-2\\documents\\visual studio 2022\\weirddungeons\\assets\\scripts\\breakablecrate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{974E110C-F02B-5B9D-CA5F-A9A5FDACF88A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\breakablecrate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{974E110C-F02B-5B9D-CA5F-A9A5FDACF88A}|Assembly-CSharp.csproj|c:\\users\\b3-7-2\\documents\\visual studio 2022\\weirddungeons\\assets\\scripts\\lootbounce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{974E110C-F02B-5B9D-CA5F-A9A5FDACF88A}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\lootbounce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{974E110C-F02B-5B9D-CA5F-A9A5FDACF88A}|Assembly-CSharp.csproj|C:\\Users\\B3-7-2\\Documents\\Visual Studio 2022\\weirddungeons\\assets\\scripts\\damagedealer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -38,37 +42,50 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
+              "Title": "BreakableCrate.cs",
+              "DocumentMoniker": "C:\\Users\\B3-7-2\\Documents\\Visual Studio 2022\\weirddungeons\\Assets\\Scripts\\BreakableCrate.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\BreakableCrate.cs",
+              "ToolTip": "C:\\Users\\B3-7-2\\Documents\\Visual Studio 2022\\weirddungeons\\Assets\\Scripts\\BreakableCrate.cs",
+              "RelativeToolTip": "Assets\\Scripts\\BreakableCrate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T07:14:18.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "CoinPickup.cs",
               "DocumentMoniker": "C:\\Users\\B3-7-2\\Documents\\Visual Studio 2022\\weirddungeons\\Assets\\Scripts\\CoinPickup.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\CoinPickup.cs",
               "ToolTip": "C:\\Users\\B3-7-2\\Documents\\Visual Studio 2022\\weirddungeons\\Assets\\Scripts\\CoinPickup.cs",
               "RelativeToolTip": "Assets\\Scripts\\CoinPickup.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-09T06:42:43.894Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "PlayerInventory.cs",
               "DocumentMoniker": "C:\\Users\\B3-7-2\\Documents\\Visual Studio 2022\\weirddungeons\\Assets\\Scripts\\PlayerInventory.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerInventory.cs",
               "ToolTip": "C:\\Users\\B3-7-2\\Documents\\Visual Studio 2022\\weirddungeons\\Assets\\Scripts\\PlayerInventory.cs",
               "RelativeToolTip": "Assets\\Scripts\\PlayerInventory.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAxwB0AAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB0AAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-09T06:35:50.261Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "LootBounce.cs",
               "DocumentMoniker": "C:\\Users\\B3-7-2\\Documents\\Visual Studio 2022\\weirddungeons\\Assets\\Scripts\\LootBounce.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\LootBounce.cs",
@@ -81,7 +98,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "DamageDealer.cs",
               "DocumentMoniker": "C:\\Users\\B3-7-2\\Documents\\Visual Studio 2022\\weirddungeons\\Assets\\Scripts\\DamageDealer.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\DamageDealer.cs",
@@ -93,7 +110,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "IDamageable.cs",
               "DocumentMoniker": "C:\\Users\\B3-7-2\\Documents\\Visual Studio 2022\\weirddungeons\\Assets\\Scripts\\IDamageable.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\IDamageable.cs",
@@ -105,7 +122,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "MeleeAttack.cs",
               "DocumentMoniker": "C:\\Users\\B3-7-2\\Documents\\Visual Studio 2022\\weirddungeons\\Assets\\Scripts\\MeleeAttack.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\MeleeAttack.cs",
@@ -117,7 +134,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 7,
               "Title": "PlayerController.cs",
               "DocumentMoniker": "C:\\Users\\B3-7-2\\Documents\\Visual Studio 2022\\weirddungeons\\Assets\\Scripts\\PlayerController.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerController.cs",
